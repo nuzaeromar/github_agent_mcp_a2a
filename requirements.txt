@@ -1,0 +1,14 @@
+# Core
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+requests>=2.31.0
+click>=8.1.7
+rich>=13.7.0
+
+# LLM providers (install the one you need)
+anthropic>=0.40.0       # for LLM_PROVIDER=anthropic (default)
+# ollama is accessed via HTTP — no extra package needed
+
+# Dev / optional
+httpx>=0.27.0           # for async HTTP in tests
